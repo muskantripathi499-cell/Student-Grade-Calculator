@@ -23,3 +23,8 @@ print("\n--- Student Result ---")
 print("Student Name:", name)
 print("Marks:", marks)
 print("Grade:", grade)
+
+if marks >= 40:
+	print("Status: Pass")
+else:
+	print("status: Fail")
