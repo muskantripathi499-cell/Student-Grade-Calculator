@@ -14,7 +14,7 @@ elif marks >= 70:
 	grade = "B"
 elif marks >= 60:
 	grade = "c"
-elif marks >= "50":
+elif marks >= 50:
 	grade = "D"
 else: 
 	grade = "Fail"
