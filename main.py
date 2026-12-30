@@ -2,18 +2,24 @@ print("Welcome to student Grade Calculator!")
 
 name = input("Enter your name: ")
 
-marks = float(input("Enter your marks: "))
-
+marks = float(input("Enter marks (0-100): ")
+if marks < 0 or marks > 100:
+			  print("Invalid marks! Please enter marks between zero and hundred.")
+	
 if marks >= 90:
+	grade = "A+"
+elif marks >= 80:
 	grade = "A"
-elif marks >= 75:
+elif marks >= 70:
 	grade = "B"
 elif marks >= 60:
-	grade = "C"
-elif marks >= 40:
+	grade = "c"
+elif marks >= "50":
 	grade = "D"
 else: 
 	grade = "Fail"
 
+print("\n--- Student Result ---")
 print("Student Name:", name)
-print("Your Grade:", grade)
+print("Marks:", marks)
+print("Grade:", grade)
