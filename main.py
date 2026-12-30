@@ -2,7 +2,7 @@ print("Welcome to student Grade Calculator!")
 
 name = input("Enter your name: ")
 
-marks = float(input("Enter marks (0-100): ")
+marks = float(input("Enter marks (0-100): "))
 if marks < 0 or marks > 100:
 			  print("Invalid marks! Please enter marks between zero and hundred.")
 	
